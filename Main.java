@@ -1,7 +1,10 @@
-public class Main{
+public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello world");
-        System.out.println("I am learning Java.");
-        System.out.println("My coding journey starts today!");
+        String name = "Hema";
+        int age = 18;
+        double marks = 85.5;
+        System.out.println("Name:" + name);
+        System.out.println("Age:" + age);
+        System.out.println("Marks:" + marks);
     }
 }
